@@ -5,7 +5,9 @@ import java.util.Arrays;
 /**
  * Utility class for common array operations.
  *
- * <p>Provides helper methods for printing and reading arrays.</p>
+ * <p>
+ * Provides helper methods for printing and reading arrays.
+ * </p>
  */
 public final class ArrayUtilities {
 
@@ -43,17 +45,11 @@ public final class ArrayUtilities {
      * @return populated integer array
      */
     public static int[] readIntArray() {
-
         int size = InputUtilities.readInt("Enter array size: ");
-
         int[] array = new int[size];
-
         for (int index = 0; index < size; index++) {
-            array[index] =
-                    InputUtilities.readInt(
-                            String.format("Element[%d]: ", index));
+            array[index] = InputUtilities.readInt(String.format("Element[%d]: ", index));
         }
-
         return array;
     }
 
@@ -63,9 +59,6 @@ public final class ArrayUtilities {
      * @param array array to validate
      */
     private static void validate(int[] array) {
-        if (array == null) {
-            throw new IllegalArgumentException(
-                    "Array cannot be null");
-        }
+        if (array == null) {throw new IllegalArgumentException("Array cannot be null");}
     }
 }

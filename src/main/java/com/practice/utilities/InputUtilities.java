@@ -8,7 +8,6 @@ import java.util.Scanner;
 public final class InputUtilities {
 
     private static final Scanner SCANNER = new Scanner(System.in);
-
     private InputUtilities() {
         throw new IllegalStateException("Utility class");
     }

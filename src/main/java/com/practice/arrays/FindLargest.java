@@ -10,9 +10,7 @@ public final class FindLargest {
     }
 
     public static int find(int[] array) {
-
         int largest = array[0];
-
         for (int number : array) {
             if (number > largest) {
                 largest = number;
