@@ -44,4 +44,15 @@ public final class InputUtilities {
         System.out.print(message);
         return SCANNER.nextDouble();
     }
+
+    /**
+     * Reads a complete line from the console.
+     *
+     * @param message prompt message
+     * @return entered line
+     */
+    public static String readLine(String message) {
+        System.out.print(message);
+        return SCANNER.nextLine();
+    }
 }
